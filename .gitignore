@@ -1,0 +1,23 @@
+# Generated outputs
+output/
+*.vsdx
+*.preview.png
+*.qa.json
+
+# Source/reference images used for experiments
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+
+# Temporary layout experiments
+*_layout.json
+*_spec.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak

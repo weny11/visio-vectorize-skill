@@ -1,0 +1,4 @@
+interface:
+  display_name: "Visio Vectorize"
+  short_description: "Render pure-vector editable Visio diagrams from JSON layouts."
+  default_prompt: "Create a pure-vector Visio diagram from a source image or structured layout."
